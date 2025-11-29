@@ -4,3 +4,4 @@
 * [FluentValidation](FluentValidation)
 * [未認証時のリダイレクト設定](未認証時のリダイレクト設定)
 * [コンポーネント選定](コンポーネント選定)
+* [WebAPIの使用設定](WebAPIの使用設定)
